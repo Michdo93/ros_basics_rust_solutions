@@ -1,0 +1,20 @@
+[package]
+name = "topics_quiz"
+version = "0.1.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[[bin]]
+name = "topics_quiz_node"
+path = "src/avoid_obstacle.rs"
+
+[dependencies]
+rclrs = "*"
+sensor_msgs = "*"
+geometry_msgs = "*"
+anyhow = "*"
+
+
+[package.metadata.ros]
+install_to_share = ["launch"]

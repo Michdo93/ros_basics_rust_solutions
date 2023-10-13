@@ -1,0 +1,11 @@
+<package format="3">
+  <name>rust_introduction_pkg</name>
+  <version>0.0.0</version>
+  <description>Rust Introduction Package</description>
+  <maintainer email="user@gmail.com">user</maintainer>
+  <license>MIT</license>
+
+  <export>
+    <build_type>ament_cargo</build_type>
+  </export>
+</package>
